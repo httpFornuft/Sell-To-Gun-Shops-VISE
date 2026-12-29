@@ -1,0 +1,86 @@
+================================================================
+                    SELL TO GUN SHOPS - VISE
+                          Version 1.0
+================================================================
+
+Sell carried weapons to gun-store clerks for 25% of the stock
+retail price. Payment goes straight into your pocket cash.
+
+REQUIREMENTS
+------------
+* GTA VI Story Mode, build 1.0.2.1.
+* VODKA with VISE Luau enabled and its bundled UI helpers.
+* Tested on Windows x64 with VISE bundle 1.2.0 (ABI 1.1).
+* No separate ViceHook mod, configuration file, or installer.
+
+This mod was tested across weapon categories on the creator's
+setup. Other builds, VISE versions, all shops and Linux have not
+been independently verified. Make a separate manual save first.
+
+INSTALLATION
+------------
+1. Close the game.
+2. Open the VODKA game folder (the folder containing vodka.exe
+   and the existing scripts folder).
+3. Extract the supplied scripts folder into that game folder.
+   Merge the folder; do not replace the entire scripts folder.
+   The mod should be at scripts/SellToGunShops.luau.
+4. If upgrading from the development build, remove only the old
+   WeaponTradeIn_HoldX_Preview.luau before launching. Do not run
+   two gun-selling mods at the same time.
+5. Launch Story Mode. No configuration is needed.
+
+HOW TO USE
+----------
+Controller:
+  Hold LT to focus on a gun-store clerk.
+  Hold X for approximately one second on "Sell Guns (Hold)".
+  Navigate using the game's menu controls (D-pad up/down).
+  Press A once to sell the selected gun, or B to exit.
+
+Mouse and keyboard:
+  Focus the clerk with RMB and follow the displayed Hold X
+  prompt and the game's menu controls. Bindings may differ.
+
+You will see the weapon's name, stock thumbnail and cash offer.
+Pressing accept starts the sale immediately. The exact carried
+weapon must be removed before cash is paid. Wait for the result
+before attempting another sale or reloading.
+
+NOTES
+-----
+* The resale rate is fixed at 25%, rounded down to whole dollars.
+  A $700 stock weapon sells for $175.
+* Prices do not include attachment, variant, condition or
+  discount adjustments.
+* Only recognized carried weapons are listed. Tools, unarmed,
+  stored items and unsupported models are excluded.
+* Sales cannot exceed the $20,000 cash-cap safeguard.
+* Ambiguous inventory records are not sold. If a removal is
+  confirmed unchanged, further sales remain available; an
+  uncertain result locks sales for that game session.
+* After an uncertain result, check the inventory and cash before
+  saving. Reload your earlier manual save if necessary.
+
+TROUBLESHOOTING
+---------------
+Check vise.log in the game folder for "SellToGunShops:" messages.
+If the prompt is missing, verify VISE is running and focus on the
+actual gun-store clerk. Include the weapon/shop and relevant log
+lines when reporting issues.
+
+UNINSTALLATION
+--------------
+Close the game and remove only scripts/SellToGunShops.luau.
+Sales already saved in your game remain in that save.
+
+CREDITS
+-------
+Original user-directed VISE Luau mod. Native helpers provided by
+VISE; inventory and weapon catalog research informed by Kerosene
+and public GTA VI modding resources. See script comments for
+research references. All game names and stock thumbnail assets
+are provided by the game; no game assets, VISE binaries, or
+third-party mod binaries are bundled.
+
+================================================================
